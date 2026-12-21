@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="Архив железа, движков и инженерных решений в истории персональных компьютерных игр.">
+  <title>АРХИВ ПК-ИГР — история персонального компьютера</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Архив ПК-игр — главная">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span>АРХИВ <b>ПК-ИГР</b></span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a class="is-current" href="index.html" aria-current="page">Архив</a>
+      <a href="eras.html">Эпохи</a>
+      <a href="studios.html">Студии</a>
+    </nav>
+    <form class="site-search" role="search">
+      <label class="sr-only" for="site-search-input">Поиск по странице</label>
+      <input id="site-search-input" type="search" placeholder="Найти в архиве" autocomplete="off">
+      <button class="search-button" type="button" aria-label="Открыть поиск" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+      </button>
+    </form>
+  </header>
+
+  <main>
+    <section class="hero page-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> ИСТОРИЯ ПЕРСОНАЛЬНЫХ КОМПЬЮТЕРОВ · 1970–2026</p>
+        <h1>Эволюция<br>компьютерных игр<span class="accent">.</span></h1>
+        <p class="hero-lead">От текстовых квестов и DOS-эры до современных графических технологий. Архив железа, движков и инженерных решений.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#showcase">Исследовать архив <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="eras.html">Читать об эпохах <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero-index" aria-hidden="true">
+        <span class="hero-index-label">КАТАЛОГ</span>
+        <span class="hero-index-number">001<span>/</span>026</span>
+        <span class="hero-index-rule"></span>
+        <span class="hero-index-note">ИГРЫ · ЖЕЛЕЗО · ИНЖЕНЕРИЯ</span>
+      </div>
+    </section>
+
+    <section class="showcase-section" id="showcase">
+      <div class="page-wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 — КОЛЛЕКЦИЯ</p>
+            <h2>Артефакты эпохи</h2>
+          </div>
+          <p class="section-note">Предметы, за которыми стоит<br>технический поворот.</p>
+        </div>
+        <div class="artifact-grid">
+          <article class="artifact-card" data-searchable data-search="IBM PC DOS 1991 дискет sound blaster">
+            <div class="artifact-visual"><img src="img/pc-ibm-dos.jpg" alt="Персональный компьютер IBM PC эпохи DOS" loading="lazy"><span class="object-index">A—01</span></div>
+            <div class="artifact-caption"><div><h3>Эра DOS и IBM PC</h3><span class="object-year">1991</span></div><p>Текстовые RPG, дискеты и первые звуковые карты AdLib / Sound Blaster.</p></div>
+          </article>
+          <article class="artifact-card" data-searchable data-search="механическая клавиатура 1987 тактильный отклик">
+            <div class="artifact-visual"><img src="img/keyboard-mech.jpg" alt="Механическая компьютерная клавиатура" loading="lazy"><span class="object-index">A—02</span></div>
+            <div class="artifact-caption"><div><h3>Механическая клавиатура</h3><span class="object-year">1987</span></div><p>Тактильный отклик и ресурс переключателей, рассчитанный на долгую работу.</p></div>
+          </article>
+          <article class="artifact-card" data-searchable data-search="3dfx voodoo 1996 видеокарта ускоритель 3d">
+            <div class="artifact-visual"><img src="img/gpu-voodoo.jpg" alt="Чип 3dfx Voodoo на плате 3D-ускорителя" loading="lazy"><span class="object-index">A—03</span></div>
+            <div class="artifact-caption"><div><h3>3D-ускорители 3dfx Voodoo</h3><span class="object-year">1996</span></div><p>Аппаратный рендеринг вывел реальномасштабную 3D-графику за пределы CPU.</p></div>
+          </article>
+          <article class="artifact-card" data-searchable data-search="оптическая мышь 1999 точность шутеры стратегии">
+            <div class="artifact-visual"><img src="img/mouse-optical.jpg" alt="Оптическая компьютерная мышь для игр" loading="lazy"><span class="object-index">A—04</span></div>
+            <div class="artifact-caption"><div><h3>Оптическая игровая мышь</h3><span class="object-year">1999</span></div><p>Точное отслеживание движения стало преимуществом в шутерах и стратегиях.</p></div>
+          </article>
+        </div>
+        <p class="empty-state" hidden>По этому запросу ничего не найдено.</p>
+      </div>
+    </section>
+
+    <section class="archive-note page-wrap">
+      <div class="archive-note-meta">
+        <p class="eyebrow">ЗАПИСЬ ИЗ АРХИВА</p>
+        <span class="mono-label">DOOM · 1993</span>
+      </div>
+      <div class="archive-note-copy">
+        <h2>Первый эпизод Doom разошёлся как shareware.</h2>
+        <p>Его можно было свободно копировать и передавать дальше; покупка зарегистрированной версии открывала остальные эпизоды. Карты, текстуры и звуки хранились в файлах WAD — это помогло вырасти сообществу авторов пользовательских уровней.</p>
+        <div class="note-links">
+          <a class="note-source-link" href="https://en.wikipedia.org/wiki/Doom_(1993_video_game)" target="_blank" rel="noopener noreferrer">Doom (1993) ↗</a>
+          <a class="note-source-link" href="https://en.wikipedia.org/wiki/Doom_engine" target="_blank" rel="noopener noreferrer">Движок Doom и WAD ↗</a>
+        </div>
+      </div>
+      <a class="archive-note-more" href="studios.html#id-tech-note">К устройству движка <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="routes-section page-wrap">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 — МАРШРУТЫ</p><h2>Продолжить исследование</h2></div>
+        <span class="mono-label">ВЫБЕРИТЕ РАЗДЕЛ ↘</span>
+      </div>
+      <div class="route-list">
+        <a class="route-card" href="eras.html" data-searchable data-search="эпохи железо поколения системы шины видеокарты">
+          <span class="route-number">01</span><span class="route-content"><span class="route-title">Эпохи и железо <span aria-hidden="true">↗</span></span><span class="route-description">Поколения систем, шины, видеокарты и переломные стандарты ПК.</span></span><span class="route-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="route-card" href="studios.html" data-searchable data-search="студии авторы инженеры команды жанры культура">
+          <span class="route-number">02</span><span class="route-content"><span class="route-title">Студии и авторы <span aria-hidden="true">↗</span></span><span class="route-description">Команды и инженеры, сформировавшие жанры, сетевую игру и культуру.</span></span><span class="route-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="route-card route-card-static" href="eras.html#engines" data-searchable data-search="движки рендер id tech build освещение пайплайн">
+          <span class="route-number">03</span><span class="route-content"><span class="route-title">Движки и рендер <span aria-hidden="true">↗</span></span><span class="route-description">От id Tech и Build до современных пайплайнов освещения.</span></span><span class="route-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="empty-state" hidden>По этому запросу ничего не найдено.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-wrap footer-inner"><a class="footer-brand" href="index.html">АРХИВ ПК-ИГР</a><span>© 2026 Архив компьютерных игр</span><nav aria-label="Дополнительная навигация"><a href="studios.html#about-project">О проекте</a><a href="img/credits.txt">Источники</a><a href="mailto:hello@pcgamearchive.example">Контакты</a></nav></div>
+  </footer>
+</body>
+</html>

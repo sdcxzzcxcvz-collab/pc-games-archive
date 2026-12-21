@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="Хронология компьютерных игр и технические изменения ПК-гейминга с 1970 по 2026 год.">
+  <title>Эпохи и железо — АРХИВ ПК-ИГР</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Архив ПК-игр — главная"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>АРХИВ <b>ПК-ИГР</b></span></a>
+    <nav class="main-nav" aria-label="Основная навигация"><a href="index.html">Архив</a><a class="is-current" href="eras.html" aria-current="page">Эпохи</a><a href="studios.html">Студии</a></nav>
+    <form class="site-search" role="search"><label class="sr-only" for="site-search-input">Поиск по странице</label><input id="site-search-input" type="search" placeholder="Найти в эпохах" autocomplete="off"><button class="search-button" type="button" aria-label="Открыть поиск" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button></form>
+  </header>
+
+  <main>
+    <section class="page-intro page-wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Архив</a><span aria-hidden="true">/</span><span>Эпохи и железо</span></nav>
+      <p class="eyebrow">ХРОНОЛОГИЯ · 1970—2026</p>
+      <h1>Поколения ПК-гейминга:<br>от дискет до трассировки<span class="accent">.</span></h1>
+      <p class="intro-lead">Ключевые сдвиги в вычислениях, графике и распространении игр — по десятилетиям.</p>
+      <div class="era-tabs" role="group" aria-label="Фильтр по эпохам">
+        <button type="button" class="era-tab is-active" data-era-filter="all" aria-pressed="true">Все эпохи</button>
+        <button type="button" class="era-tab" data-era-filter="1970-1985" aria-pressed="false">1970–1985</button>
+        <button type="button" class="era-tab" data-era-filter="1986-1995" aria-pressed="false">1986–1995</button>
+        <button type="button" class="era-tab" data-era-filter="1996-2005" aria-pressed="false">1996–2005</button>
+        <button type="button" class="era-tab" data-era-filter="2006-2026" aria-pressed="false">2006–2026</button>
+      </div>
+    </section>
+
+    <section class="timeline page-wrap" aria-label="Лента эпох">
+      <article class="era-entry era-entry-text" data-era="1970-1985" data-searchable data-search="1970 1985 домашние микрокомпьютеры процессор 8-бит кассеты диски">
+        <div class="era-entry-copy">
+          <p class="eyebrow">1970—1985 <span class="entry-index">01 / 04</span></p>
+          <h2>Домашние микрокомпьютеры</h2>
+          <p>Первые персональные системы сделали компьютер личным инструментом. Игры запускались с кассет и дискет, а ограничения памяти формировали компактный код и простую графику.</p>
+          <ul class="fact-list"><li><span>Вычисления</span><b>8-битные CPU</b></li><li><span>Носители</span><b>Кассеты, дискеты</b></li><li><span>Жанры</span><b>Аркады, текстовые игры</b></li></ul>
+        </div>
+        <div class="era-note"><span class="note-mark">↳</span><p>Apple II, Commodore PET и TRS-80 — разные платформы, но общий переход от лаборатории к домашнему столу.</p></div>
+      </article>
+
+      <article class="era-entry era-entry-image" data-era="1986-1995" data-searchable data-search="1980 1990 DOS IBM PC совместимые Sound Blaster дискеты RPG симуляторы">
+        <div class="era-image"><img src="img/era-dos-crt.jpg" alt="IBM PC 5150 с ЭЛТ-монитором и клавиатурой" loading="lazy"><span class="image-caption">КАТАЛОГ · 02—04</span></div>
+        <div class="era-entry-copy">
+          <p class="eyebrow">1986—1995 <span class="entry-index">02 / 04</span></p>
+          <h2>Домашние микрокомпьютеры и DOS</h2>
+          <p>IBM PC-совместимые системы закрепили открытую архитектуру: комплектующие можно было менять и расширять без покупки новой платформы.</p>
+          <ul class="fact-list"><li><span>Звук</span><b>PC Speaker → Sound Blaster</b></li><li><span>Носители</span><b>5,25″ и 3,5″ дискеты</b></li><li><span>Жанры</span><b>Квесты, RPG, симуляторы</b></li></ul>
+        </div>
+      </article>
+
+      <article class="era-entry era-entry-image era-entry-reverse" data-era="1996-2005" data-searchable data-search="1990 3D ускорение LAN Ethernet Glide Direct3D OpenGL Doom Quake StarCraft Steam шейдеры">
+        <div class="era-image"><img src="img/era-lan-setup.jpg" alt="Коммутатор и кабели локальной сети на LAN-встрече" loading="lazy"><span class="image-caption">КАТАЛОГ · 03—04</span></div>
+        <div class="era-entry-copy">
+          <p class="eyebrow">1996—2005 <span class="entry-index">03 / 04</span></p>
+          <h2>3D-ускорение и LAN-культура</h2>
+          <p>Переход от спрайтов к полигонам и матчи по локальной сети превратили ПК в главную площадку для шутеров и RTS. Позже программируемые шейдеры добавили гибкость свету и материалам, а Steam (2003) изменил цифровую дистрибуцию.</p>
+          <ul class="fact-list"><li><span>Графика</span><b>Glide, Direct3D, OpenGL</b></li><li><span>Сеть</span><b>Ethernet / LAN</b></li><li><span>Ориентиры</span><b>Doom, Quake, StarCraft</b></li></ul>
+        </div>
+      </article>
+
+      <article class="era-entry era-entry-image" data-era="2006-2026" data-searchable data-search="2000 2026 GPU многоядерность SSD DirectX 10 трассировка лучей ray tracing">
+        <div class="era-image"><img src="img/era-shader-gpu.jpg" alt="Видеокарта с графическим процессором крупным планом" loading="lazy"><span class="image-caption">КАТАЛОГ · 04—04</span></div>
+        <div class="era-entry-copy">
+          <p class="eyebrow">2006—2026 <span class="entry-index">04 / 04</span></p>
+          <h2>Многоядерность и трассировка</h2>
+          <p>Многоядерные CPU и мощные GPU стали обычной основой игрового ПК. SSD сократил загрузки, а аппаратная трассировка лучей и масштабирование изображения перенесли часть рендеринга в специализированные блоки.</p>
+          <ul class="fact-list"><li><span>Вычисления</span><b>Многоядерные CPU / GPU</b></li><li><span>Хранение</span><b>SSD, NVMe</b></li><li><span>Графика</span><b>Шейдеры, ray tracing</b></li></ul>
+        </div>
+      </article>
+      <p class="empty-state" hidden>В этой эпохе или по этому запросу материалов нет.</p>
+    </section>
+
+    <section class="tech-focus">
+      <div class="page-wrap tech-focus-inner">
+        <div class="tech-focus-label">
+          <p class="eyebrow">РАЗБОР АРТЕФАКТА · 1996</p>
+          <span class="mono-label">3DFX VOODOO</span>
+        </div>
+        <div class="tech-focus-copy">
+          <h2>У Voodoo была ровно одна задача: ускорять 3D.</h2>
+          <p>Для рабочего стола и 2D-изображения по-прежнему требовалась отдельная видеокарта. Её соединяли с Voodoo кабелем VGA pass-through, а игры обращались к ускорителю через API Glide.</p>
+          <div class="note-links">
+            <a class="note-source-link" href="https://en.wikipedia.org/wiki/Voodoo_Graphics" target="_blank" rel="noopener noreferrer">Архитектура Voodoo Graphics ↗</a>
+            <a class="note-source-link" href="https://en.wikipedia.org/wiki/Glide_(API)" target="_blank" rel="noopener noreferrer">API Glide ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison-section">
+      <div class="page-wrap">
+        <div class="section-heading"><div><p class="eyebrow">СВОДКА</p><h2>Что менялось вместе с играми</h2></div><span class="mono-label">4 ЭТАПА · 4 СДВИГА</span></div>
+        <p class="table-hint">Прокрутите таблицу вправо, чтобы увидеть остальные столбцы.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Сравнительная таблица поколений ПК-гейминга">
+          <table class="comparison-table">
+            <thead><tr><th>Этап</th><th>Графика</th><th>Хранение</th><th>Главный сдвиг</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1970–1985</th><td>Текст, тайловая 2D</td><td>Кассета, дискета</td><td>Домашний микрокомпьютер</td></tr>
+              <tr><th scope="row">1986–1995</th><td>VGA, спрайты</td><td>5,25″ / 3,5″</td><td>Открытая PC-совместимость</td></tr>
+              <tr><th scope="row">1996–2005</th><td>Аппаратное 3D, шейдеры</td><td>CD-ROM, DVD</td><td>GPU и цифровая дистрибуция</td></tr>
+              <tr><th scope="row">2006–2026</th><td>Программируемый рендер, RT</td><td>SSD, NVMe</td><td>Многоядерность и вычисления на GPU</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="engine-note page-wrap" id="engines"><p class="eyebrow">СЛЕДУЮЩИЙ СЛОЙ</p><div><h2>Движки — это тоже история железа.</h2><p>Посмотрите, как id Tech, Build и другие технологии меняли создание уровней и рендеринг.</p></div><a class="button button-outline" href="studios.html">Студии и авторы <span aria-hidden="true">→</span></a></section>
+  </main>
+
+  <footer class="site-footer" id="sources"><div class="page-wrap footer-inner"><a class="footer-brand" href="index.html">АРХИВ ПК-ИГР</a><span>© 2026 Архив компьютерных игр</span><nav aria-label="Дополнительная навигация"><a href="studios.html#about-project">О проекте</a><a href="img/credits.txt">Источники</a><a href="mailto:hello@pcgamearchive.example">Контакты</a></nav></div></footer>
+</body>
+</html>

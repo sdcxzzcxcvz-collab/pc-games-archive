@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="Студии, инженеры и технологии, повлиявшие на историю компьютерных игр.">
+  <title>Студии и авторы — АРХИВ ПК-ИГР</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Архив ПК-игр — главная"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>АРХИВ <b>ПК-ИГР</b></span></a>
+    <nav class="main-nav" aria-label="Основная навигация"><a href="index.html">Архив</a><a href="eras.html">Эпохи</a><a class="is-current" href="studios.html" aria-current="page">Студии</a></nav>
+    <form class="site-search" role="search"><label class="sr-only" for="site-search-input">Поиск по странице</label><input id="site-search-input" type="search" placeholder="Найти студию" autocomplete="off"><button class="search-button" type="button" aria-label="Открыть поиск" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button></form>
+  </header>
+
+  <main>
+    <section class="page-intro page-wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Архив</a><span aria-hidden="true">/</span><span>Студии и авторы</span></nav>
+      <p class="eyebrow">ЛЮДИ · ИНСТРУМЕНТЫ · ТЕХНОЛОГИИ</p>
+      <h1>Команды, изменившие<br>архитектуру игр<span class="accent">.</span></h1>
+      <p class="intro-lead">Не только сюжеты и арт — ключевые студии ПК-истории двигали вперёд сетевой код, моддинг и инструменты разработки.</p>
+    </section>
+
+    <section class="studio-section page-wrap">
+      <div class="section-heading"><div><p class="eyebrow">КАРТОТЕКА · 04 КОМАНДЫ</p><h2>Следы в коде и культуре</h2></div><span class="mono-label">ПОИСК ДОСТУПЕН В ШАПКЕ ↑</span></div>
+      <div class="studio-grid">
+        <article class="studio-card" data-searchable data-search="id software id tech doom quake движок сетевой код моды">
+          <div class="studio-image"><img src="img/studio-id.jpg" alt="Системный блок раннего IBM PC 5150" loading="lazy"><span class="studio-era">С 1991</span></div>
+          <div class="studio-body"><p class="eyebrow">ДВИЖКИ · СЕТЕВОЙ КОД</p><h3>id Software</h3><p>Серия id Tech провела индустрию от быстрых 2D-движков к полноценному 3D. Doom и Quake задали ориентиры для сетевых матчей, редакторов уровней и распространения пользовательских модификаций.</p><div class="tag-row"><span>id Tech</span><span>BSP</span><span>моддинг</span></div></div>
+        </article>
+        <article class="studio-card" data-searchable data-search="Valve half-life source steam моды цифровая дистрибуция нарратив">
+          <div class="studio-image"><img src="img/studio-valve.jpg" alt="Серверы Dell PowerEdge для сетевой инфраструктуры" loading="lazy"><span class="studio-era">С 1996</span></div>
+          <div class="studio-body"><p class="eyebrow">НАРРАТИВ · ДИСТРИБУЦИЯ</p><h3>Valve</h3><p>Half-Life встроила рассказ в пространство и действия игрока. Поддержка модов помогла появиться новым проектам, а Steam превратился в одну из ключевых платформ цифрового распространения ПК-игр.</p><div class="tag-row"><span>Source</span><span>мод-сцена</span><span>Steam</span></div></div>
+        </article>
+        <article class="studio-card" data-searchable data-search="Blizzard Entertainment Warcraft StarCraft Diablo RTS RPG баланс соревнования">
+          <div class="studio-image"><img src="img/studio-blizzard.jpg" alt="Игровая сцена LAN-турнира DreamHack 2004" loading="lazy"><span class="studio-era">С 1991</span></div>
+          <div class="studio-body"><p class="eyebrow">БАЛАНС · СОРЕВНОВАНИЯ</p><h3>Blizzard Entertainment</h3><p>Warcraft, StarCraft и Diablo отточили читаемость интерфейса и баланс стратегий и RPG. Долгая поддержка StarCraft укрепила соревновательную сцену и культуру наблюдения за игрой.</p><div class="tag-row"><span>RTS</span><span>RPG</span><span>киберспорт</span></div></div>
+        </article>
+        <article class="studio-card" data-searchable data-search="Remedy Entertainment Northlight физика освещение Alan Wake 2 рендер">
+          <div class="studio-image"><img src="img/studio-remedy.jpg" alt="Видеокарты и материнские платы крупным планом" loading="lazy"><span class="studio-era">С 1995</span></div>
+          <div class="studio-body"><p class="eyebrow">РЕНДЕРИНГ · ИНСТРУМЕНТЫ</p><h3>Remedy Entertainment</h3><p>Собственный движок Northlight объединяет инструменты для постановки, физические материалы и сложное освещение. На примере Alan Wake 2 студия исследует современный GPU-рендеринг, включая трассировку лучей.</p><div class="tag-row"><span>Northlight</span><span>освещение</span><span>физика</span></div></div>
+        </article>
+      </div>
+      <p class="empty-state" hidden>Подходящих студий не найдено.</p>
+    </section>
+
+    <section class="studio-insight page-wrap" id="id-tech-note">
+      <div class="studio-insight-label">
+        <p class="eyebrow">ФАЙЛ ДВИЖКА · 01</p>
+        <span class="mono-label">DOOM / ID TECH 1</span>
+      </div>
+      <div class="studio-insight-copy">
+        <h2>Как Doom быстро решал, что рисовать.</h2>
+        <p>Карта уровня хранилась в WAD вместе с графикой и звуком. BSP-дерево заранее делило пространство на части, чтобы движок мог эффективнее определять порядок стен для отрисовки — важный приём для программного рендеринга на компьютерах 1993 года.</p>
+        <div class="note-links">
+          <a class="note-source-link" href="https://en.wikipedia.org/wiki/Doom_engine" target="_blank" rel="noopener noreferrer">Устройство Doom engine ↗</a>
+          <a class="note-source-link" href="https://en.wikipedia.org/wiki/Binary_space_partitioning" target="_blank" rel="noopener noreferrer">BSP ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="computing-section" id="about-project">
+      <div class="page-wrap computing-inner">
+        <div><p class="eyebrow">ЗАМЕТКИ РЕДАКЦИИ</p><h2>Как это связано<br>с информатикой</h2></div>
+        <ol class="computing-list">
+          <li><span class="computing-number">01</span><div><h3>Алгоритмы и структуры данных</h3><p>BSP-деревья, поиск пути, сжатие текстур.</p></div></li>
+          <li><span class="computing-number">02</span><div><h3>Сети</h3><p>Синхронизация состояния и компенсация задержек.</p></div></li>
+          <li><span class="computing-number">03</span><div><h3>Инструменты</h3><p>Редакторы карт, профилировщики и кроссплатформенность.</p></div></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="page-wrap footer-inner"><a class="footer-brand" href="index.html">АРХИВ ПК-ИГР</a><span>© 2026 Архив компьютерных игр</span><nav aria-label="Дополнительная навигация"><a href="#about-project">О проекте</a><a href="img/credits.txt">Источники</a><a href="mailto:hello@pcgamearchive.example">Контакты</a></nav></div></footer>
+</body>
+</html>

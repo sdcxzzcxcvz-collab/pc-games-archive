@@ -1,0 +1,66 @@
+Image credits and licenses
+=========================
+
+pc-ibm-dos.jpg
+IBM PC 5150; creator is not named on the file page.
+CC BY-SA 3.0 Unported: https://creativecommons.org/licenses/by-sa/3.0/
+Source: https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg
+
+keyboard-mech.jpg
+"IBM Model M keyboard in Dvorak" by nayukim.
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+Source: https://www.flickr.com/photo.gne?id=4039885305
+
+gpu-voodoo.jpg
+"Voodoo graphics card" by Hades2k.
+CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+Source: https://www.flickr.com/photo.gne?id=6236189739
+
+mouse-optical.jpg
+"ComputerMouseCloseup3.jpg"; CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:ComputerMouseCloseup3.jpg
+
+era-dos-crt.jpg
+"IBM Personal Computer (1981).jpg" by Federigo Federighi.
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Source: https://commons.wikimedia.org/wiki/File:IBM_Personal_Computer_(1981).jpg
+
+era-lan-setup.jpg
+"LAN party in France in 2003.jpg" by Syced; CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:LAN_party_in_France_in_2003.jpg
+
+era-shader-gpu.jpg
+"nVidia G71 GPU" by Diego3336.
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+Source: https://www.flickr.com/photo.gne?id=24722340467
+
+studio-id.jpg
+"IBM PC 5150 no monitor" by Marcin Wichary.
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+Source: https://commons.wikimedia.org/wiki/File:IBM_PC_5150_no_monitor.jpg
+
+studio-valve.jpg
+"Servers" by JohnSeb.
+CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+Source: https://www.flickr.com/photo.gne?id=3425464
+
+studio-blizzard.jpg
+"Winter 2004 DreamHack LAN Party" by Toffelg.
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+Source: https://commons.wikimedia.org/wiki/File:Winter_2004_DreamHack_LAN_Party.jpg
+
+studio-remedy.jpg
+"Pieces of Nvidia GeForce 4 Ti Graphics Card and MSI K9A2 Neo (CF) Mainboard 3/3" by qubodup; CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://www.flickr.com/photo.gne?id=8278033751
+
+Technical references
+====================
+
+Doom (1993) and its shareware release: https://en.wikipedia.org/wiki/Doom_(1993_video_game)
+Doom engine, WAD resources and BSP rendering: https://en.wikipedia.org/wiki/Doom_engine
+Binary space partitioning: https://en.wikipedia.org/wiki/Binary_space_partitioning
+3dfx Voodoo Graphics: https://en.wikipedia.org/wiki/Voodoo_Graphics
+Glide API: https://en.wikipedia.org/wiki/Glide_(API)
